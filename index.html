@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat App CSS Illustration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Formas decorativas de fondo -->
+  <div class="bg-shape-left"></div>
+  <div class="bg-shape-right"></div>
+
+  <main class="container">
+    
+    <!-- UI del Teléfono -->
+    <section class="phone-mockup">
+      <div class="phone-screen">
+        
+        <!-- Notch superior del teléfono -->
+        <div class="phone-notch"></div>
+
+        <!-- Header del Chat -->
+        <header class="chat-header">
+          <div class="user-info">
+            <span class="back-arrow">&#10094;</span>
+            <img src="images/avatar.jpg" alt="Samuel Green" class="avatar">
+            <div class="user-details">
+              <h2>Samuel Green</h2>
+              <p>Available to Walk</p>
+            </div>
+          </div>
+          <div class="options-menu">&#8942;</div>
+        </header>
+
+        <!-- Cuerpo del Chat -->
+        <div class="chat-body">
+          
+          <div class="chat-bubble left">
+            That sounds great. I’d be happy with that.
+          </div>
+
+          <div class="chat-bubble left">
+            Could you send over some pictures of your dog, please?
+          </div>
+
+          <!-- Galería de fotos del perro -->
+          <div class="chat-images right">
+            <img src="images/dog-image-1.jpg" alt="Dog 1">
+            <img src="images/dog-image-2.jpg" alt="Dog 2">
+            <img src="images/dog-image-3.jpg" alt="Dog 3">
+          </div>
+
+          <div class="chat-bubble right">
+            Here are a few pictures. She’s a happy girl!
+          </div>
+
+          <div class="chat-bubble right">
+            Can you make it?
+          </div>
+
+          <div class="chat-bubble left">
+            She looks so happy! The time we discussed works. How long shall I take her out for?
+          </div>
+
+          <!-- Opciones de Tarifa/Pago -->
+          <div class="option-card">
+            <label class="radio-container">
+              <input type="radio" name="walk-option">
+              <span class="custom-radio"></span>
+              <span class="option-text">30 minute walk</span>
+            </label>
+            <span class="price">$29</span>
+          </div>
+
+          <div class="option-card">
+            <label class="radio-container">
+              <input type="radio" name="walk-option">
+              <span class="custom-radio"></span>
+              <span class="option-text">1 hour walk</span>
+            </label>
+            <span class="price">$49</span>
+          </div>
+
+        </div>
+
+        <!-- Footer / Campo de Texto -->
+        <footer class="chat-footer">
+          <input type="text" placeholder="Type a message…" readonly>
+          <button class="send-btn" aria-label="Send message">&#10095;</button>
+        </footer>
+
+      </div>
+    </section>
+
+    <!-- Sección de Texto Explicativo -->
+    <section class="hero-text">
+      <h1>Simple booking</h1>
+      <p>
+        Stay in touch with our dog walkers through the chat interface. This makes it easy to discuss arrangements and make bookings. Once the walk has been completed you can rate your walker and book again all through the chat.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
