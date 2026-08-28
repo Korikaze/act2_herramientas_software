@@ -327,3 +327,13 @@ body {
     border-top-right-radius: 500px;
   }
 }
+
+.options-group {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
