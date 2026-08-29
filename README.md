@@ -44,6 +44,7 @@ act2_herramientas_software/
 ├── style.css               # Hoja de estilos principal en CSS3
 └── README.md               # Documentación del proyecto
 
+```
 ---
 
 ## 🛠️ Herramientas Utilizadas
@@ -58,11 +59,11 @@ act2_herramientas_software/
 * **GitHub Pages:** Despliegue del sitio web.
 
 ## 👥 Integrantes del Grupo
-** Santiago Cárdenas
+* Santiago Cárdenas
 
-** Luisa Puentes
+* Luisa Puentes
 
-** Juan Romero
+* Juan Romero
 
 ## 📄 Licencia
 Este proyecto se desarrolló únicamente con fines educativos para la Universidad de La Salle. Los diseños originales pertenecen a Frontend Mentor.
