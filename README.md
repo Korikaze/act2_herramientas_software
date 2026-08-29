@@ -11,8 +11,11 @@ Sitio Web Publicado: https://korikaze.github.io/act2_herramientas_software/
 Repositorio del Proyecto: https://github.com/Korikaze/act2_herramientas_software
 ---
 🎨 Vista Previa del Proyecto
-Versión Móvil	Versión Escritorio
-![Vista Móvil](images/mobile-preview.png)	![Vista Escritorio](images/desktop-preview.png)
+
+| Versión Móvil | Versión Escritorio |
+| --- | --- |
+| ![Vista Móvil](images/mobile-preview.png) | ![Vista Escritorio](images/desktop-preview.png) |
+
 ---
 
 ## 🚀 Características y Técnicas Implementadas
